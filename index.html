@@ -199,6 +199,18 @@ footer{position:relative;z-index:1;background:var(--text);color:#fff;padding:48p
   .wp-photo{width:68%;}
 }
 #wpRenderBehind{max-height:500px;}.wp-hint{position:relative;z-index:5;}
+#sWatchPod{flex-direction:column;}
+.wp-skills{max-width:1200px;width:100%;margin:44px auto 0;padding:0 48px;box-sizing:border-box;}
+.wp-skills-h{display:flex;align-items:baseline;gap:14px;margin:0 0 18px;flex-wrap:wrap;}
+.wp-skills-h h3{font-size:26px;font-weight:800;letter-spacing:-.5px;color:var(--text);margin:0;}
+.wp-skills-h span{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);}
+.wp-skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;}
+.wp-skill{background:rgba(255,255,255,0.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(200,220,245,0.9);border-radius:16px;padding:22px 22px 20px;box-shadow:0 8px 30px rgba(0,0,0,0.06);}
+.wp-skill .n{font-size:12px;font-weight:800;letter-spacing:.12em;color:var(--teal);}
+.wp-skill h4{font-size:18px;font-weight:800;color:var(--text);margin:6px 0 6px;letter-spacing:-.2px;}
+.wp-skill p{font-size:14px;line-height:1.5;color:var(--text2);margin:0;}
+@media(max-width:900px){.wp-skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.wp-skills{padding:0 24px;margin-top:28px;}}
+@media(max-width:560px){.wp-skill-grid{grid-template-columns:minmax(0,1fr);gap:12px;}}
 </style>
 </head>
 <body>
@@ -418,6 +430,18 @@ footer{position:relative;z-index:1;background:var(--text);color:#fff;padding:48p
       </div>
       <div class="proj-tags"><span class="tag">PCB Design</span><span class="tag">ESP32</span><span class="tag">Firmware</span><span class="tag">Capacitive Touch</span><span class="tag">Bluetooth Audio</span><span class="tag">3D Printing</span><span class="tag">CAD</span><span class="tag">Swift</span></div>
       <div class="proj-links"><a class="proj-link" href="clikk/">Join the waitlist</a><a class="proj-link" href="https://www.kickstarter.com/profile/157675777" target="_blank" rel="noopener">Kickstarter</a></div>
+    </div>
+  </div>
+
+  <div class="wp-skills reveal">
+    <div class="wp-skills-h"><span>What I built</span><h3>One product, six skills</h3></div>
+    <div class="wp-skill-grid">
+      <div class="wp-skill"><div class="n">01</div><h4>PCB design</h4><p>Schematics, 2-layer layouts, parts sourcing and JLCPCB assembly files for two custom boards.</p></div>
+      <div class="wp-skill"><div class="n">02</div><h4>Embedded firmware</h4><p>ESP32 in C++: input handling, click arbitration, power management and deep sleep.</p></div>
+      <div class="wp-skill"><div class="n">03</div><h4>Bluetooth</h4><p>A Bluetooth keyboard (BLE HID) and Bluetooth audio (A2DP) running together.</p></div>
+      <div class="wp-skill"><div class="n">04</div><h4>CAD + 3D printing</h4><p>30+ case revisions, tolerances, snap fits and multi-colour prints.</p></div>
+      <div class="wp-skill"><div class="n">05</div><h4>Prototyping</h4><p>From foil on paper to soldered, tested, working hardware.</p></div>
+      <div class="wp-skill"><div class="n">06</div><h4>Product + launch</h4><p>Pricing, reward tiers, supply chain and a Kickstarter campaign.</p></div>
     </div>
   </div>
 </section>
